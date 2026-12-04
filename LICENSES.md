@@ -1,74 +1,56 @@
 # Lisensi dan Atribusi
 
-ASN Dict. (Alpi Sukrian Nasution, ASN Studio, ASN Suite) versi 1.3 adalah hasil **fork** dari repositori
-[Kamus-Inggris-Indonesia](https://github.com/abdularis/Kamus-Inggris-Indonesia) oleh **abdularis**.
-Dokumen ini memuat atribusi karya asal, atribusi karya baru, serta pemilik hak cipta, versi, lisensi, dan
-kewajiban atribusi komponen pihak ketiga.
+ASN Dict. v1.3 — © 2026 Alpi Sukrian Nasution, ASN Studio (ASN Suite).
 
-## 0. Asal-usul proyek dan pembagian atribusi
+Saya mengembangkan ASN Dict. sebagai *custom build* dari repositori [Kamus-Inggris-Indonesia](https://github.com/abdularis/Kamus-Inggris-Indonesia) oleh **abdularis**.
+
+## 1. Asal-usul dan atribusi
 
 | Bagian | Sumber | Atribusi |
 |---|---|---|
-| Kerangka aplikasi, logika pencarian, dan **database kamus** (`app/src/main/assets/databases/data.db.gz`) | Repositori [abdularis/Kamus-Inggris-Indonesia](https://github.com/abdularis/Kamus-Inggris-Indonesia) | © abdularis, tunduk pada ketentuan lisensi repositori asal (lihat 0.1) |
-| Perubahan pada database di versi 1.1 (urutan arti) dan 1.3 (koreksi salah ketik, penggabungan entri duplikat; lihat `CHANGELOG.md` dan `tools/`) | Turunan dari database di atas | Tidak mengubah status hak cipta data asal; tetap tunduk pada ketentuan lisensi repositori asal |
-| Antarmuka (tema gelap, tipografi, tata letak), ikon aplikasi (`ic_launcher_*`, `design/`), optimasi performa, skrip `tools/`, dokumentasi, dan seluruh aset yang dibuat, dikustomisasi, atau ditambahkan secara mandiri | Karya baru | © 2026 **Alpi Sukrian Nasution** (ASN Studio, ASN Suite) |
+| Kerangka aplikasi dan logika pencarian dasar | [abdularis/Kamus-Inggris-Indonesia](https://github.com/abdularis/Kamus-Inggris-Indonesia) | © abdularis; hak atas bagian yang diturunkan tetap pada pemilik aslinya |
+| Antarmuka, ikon peluncur (`ic_launcher_*`, `design/`), optimasi performa, skrip `tools/`, dokumentasi, dan aset yang saya buat atau kustomisasi sendiri | Karya saya | © 2026 Alpi Sukrian Nasution (ASN Studio, ASN Suite) |
 
-### 0.1 Lisensi dan atribusi database
+Atribusi di atas adalah pengakuan sumber. Hak cipta atas karya saya tidak melepas hak pemilik asli atas bagian yang diturunkan darinya. Saya belum menetapkan lisensi terbuka untuk karya saya; seluruh hak dicadangkan.
 
-- Database kamus (31.718 entri ENG → IND, 40.923 entri IND → ENG, dan 38.084 pemetaan bentuk kata) **berasal dari repositori
-  [Kamus-Inggris-Indonesia](https://github.com/abdularis/Kamus-Inggris-Indonesia) oleh abdularis**. Hak atas isi data tetap pada
-  pemilik aslinya.
-- Penggunaan, penyalinan, dan distribusi database ini **harus mengikuti ketentuan lisensi yang berlaku pada repositori asal**.
-  Berkas lisensi repositori asal tidak ikut tersalin di repositori ini dan **tidak dapat diverifikasi dari lingkungan tempat
-  dokumen ini disusun**, sehingga teks lisensi asal sengaja tidak dikutip atau dikarang di sini. Sebelum mendistribusikan APK atau
-  repositori ini, periksa berkas `LICENSE`/README di repositori asal dan penuhi syaratnya (mis. menyertakan teks lisensi dan
-  pemberitahuan hak cipta bila diwajibkan), lalu salin teksnya ke bagian ini.
-- Repositori asal sendiri tidak mencantumkan sumber primer data kamus; bila pemilik asli data tersebut diketahui, atribusinya
-  perlu ditambahkan.
-- Kode sumber dan aset karya baru milik Alpi Sukrian Nasution (tabel 0) tidak otomatis melepas ketentuan lisensi repositori asal
-  atas bagian yang diturunkan darinya.
+## 2. Komponen pihak ketiga
 
-## 1. Komponen pihak ketiga
-### 1.1 Komponen yang ikut terpasang di APK
+### 2.1 Terpasang di APK
 
 | Komponen | Versi | Pemilik hak cipta | Lisensi |
 |---|---|---|---|
-| AndroidX AppCompat (`androidx.appcompat:appcompat`) | 1.6.1 | The Android Open Source Project | Apache 2.0 |
-| Pustaka AndroidX transitif dari AppCompat (annotation, core, fragment, lifecycle, savedstate, dan sejenisnya) | mengikuti POM AppCompat 1.6.1 | The Android Open Source Project | Apache 2.0 |
-| SQLiteAssetHelper (`com.readystatesoftware.sqliteasset:sqliteassethelper`) | 2.0.1 | readyState Software Ltd dan The Android Open Source Project | Apache 2.0 |
-| Font Manrope (`res/font/manrope_static_regular.ttf`, `manrope_static_semibold.ttf`, `manrope_static_bold.ttf`) | 4.505 | The Manrope Project Authors (https://github.com/googlefonts/manrope) | SIL Open Font License 1.1 |
-| Ikon vektor `asn_ic_search`, `asn_ic_close`, `asn_ic_swap_horiz`, `asn_ic_volume_up` | tidak tercatat | Lihat catatan 2.2 | Apache 2.0 (lihat catatan 2.2) |
+| AndroidX AppCompat (`androidx.appcompat:appcompat`) | 1.6.1 | The Android Open Source Project | Apache-2.0 |
+| Pustaka AndroidX transitif AppCompat (annotation, core, fragment, lifecycle, savedstate, dll.) | mengikuti POM AppCompat 1.6.1 | The Android Open Source Project | Apache-2.0 |
+| SQLiteAssetHelper (`com.readystatesoftware.sqliteasset:sqliteassethelper`) | 2.0.1 | readyState Software Ltd dan The Android Open Source Project | Apache-2.0 |
+| Font Manrope (`manrope_static_regular.ttf`, `manrope_static_semibold.ttf`, `manrope_static_bold.ttf`) | 4.505 | The Manrope Project Authors (https://github.com/googlefonts/manrope) | SIL OFL 1.1 |
 
-Kewajiban:
+**Kewajiban Apache-2.0.** Sertakan salinan lisensi (bagian 4.1) dan pertahankan pemberitahuan hak cipta. Komponen di atas tidak diketahui membawa berkas NOTICE; periksa kembali bila versi dependency berubah.
 
-- **Apache 2.0:** menyertakan salinan lisensi (bagian 3.1) dan mempertahankan pemberitahuan hak cipta. Komponen di atas tidak diketahui membawa berkas NOTICE; periksa kembali bila versi dependency diubah.
-- **OFL 1.1:** font boleh dibundel dan digunakan bersama perangkat lunak. Pemberitahuan hak cipta di atas dan teks lisensi (bagian 3.2) wajib menyertai setiap salinan font. Font tidak boleh dijual sendiri. Berkas font di proyek ini telah dimodifikasi: sejak versi 1.2 berupa tiga font statis (Regular 400, SemiBold 600, Bold 700) yang diturunkan dari variable font Manrope 4.505 (sumbu bobot sebelumnya sudah dibatasi 400–700) dengan alat fontTools, lalu tabel nama dan penanda gayanya disesuaikan; variable font `manrope_vf.ttf` tidak lagi dibundel. Nama font Manrope dipertahankan karena Manrope tidak mendeklarasikan Reserved Font Name pada pemberitahuan hak ciptanya.
+**Kewajiban OFL 1.1.** Pemberitahuan hak cipta dan teks lisensi (bagian 4.2) wajib menyertai setiap salinan font; font tidak boleh dijual tersendiri. Sejak v1.2, berkas font berupa tiga font statis (400, 600, 700) yang diturunkan dengan fontTools dari variable font Manrope 4.505 (sumbu bobot sudah dibatasi 400–700), dengan tabel nama dan penanda gaya disesuaikan. Saya mempertahankan nama Manrope karena pemberitahuan hak cipta pada berkas tidak mendeklarasikan *Reserved Font Name*; hal ini belum saya cocokkan dengan `OFL.txt` resmi.
 
-### 1.2 Komponen yang ada di repositori tetapi bukan bagian APK
+### 2.2 Ada di repositori, bukan bagian APK
 
-| Komponen | Versi | Pemilik hak cipta | Lisensi | Catatan |
-|---|---|---|---|---|
-| Gradle Wrapper (`gradle/wrapper/gradle-wrapper.jar`, `gradlew`, `gradlew.bat`) | 8.5 | Gradle Inc. | Apache 2.0 | Ikut dalam repositori; pertahankan pemberitahuan dan lisensi |
-| Android Gradle Plugin | 8.2.2 | Google LLC | Apache 2.0 | Alat build, tidak didistribusikan |
-| JUnit | 4.13.2 | JUnit contributors | Eclipse Public License 1.0 | Hanya untuk uji unit, tidak didistribusikan |
-| Hamcrest Core (transitif JUnit) | 1.3 | Hamcrest contributors | BSD 3-Clause | Hanya untuk uji unit, tidak didistribusikan |
-| `actions/checkout`, `actions/setup-java`, `actions/upload-artifact` | v4 | GitHub, Inc. | MIT | Dijalankan di CI, tidak didistribusikan |
+| Komponen | Versi | Pemilik hak cipta | Lisensi |
+|---|---|---|---|
+| Gradle Wrapper (`gradle-wrapper.jar`, `gradlew`, `gradlew.bat`) | 8.5 | Gradle, Inc. | Apache-2.0 |
+| Android Gradle Plugin | 8.2.2 | Google LLC | Apache-2.0 |
+| JUnit | 4.13.2 | JUnit contributors | EPL-1.0 |
+| Hamcrest Core (transitif JUnit) | 1.3 | Hamcrest contributors | BSD-3-Clause |
+| `actions/checkout`, `setup-java`, `upload-artifact` | v4 | GitHub, Inc. | MIT |
 
-## 2. Catatan dan hal yang belum dapat diverifikasi
+Komponen ini tidak saya distribusikan bersama APK. Gradle Wrapper tersimpan di repositori, dan pemberitahuan serta lisensinya tetap saya pertahankan.
 
-1. **Pohon dependency transitif.** Daftar transitif di bagian 1 disusun dari pengetahuan tentang AppCompat 1.6.1, bukan dari hasil resolusi Gradle, karena lingkungan audit tidak memiliki akses jaringan. Untuk daftar pasti, jalankan `./gradlew :app:dependencies --configuration releaseRuntimeClasspath`. AppCompat 1.6.1 umumnya juga menarik `org.jetbrains.kotlin:kotlin-stdlib` (JetBrains s.r.o., Apache 2.0).
-2. **Ikon vektor.** Keempat ikon memiliki bentuk path yang sama dengan set Material Design Icons. Proyek asli tidak mencatat sumbernya, sehingga pemilik hak cipta dan lisensi pastinya tidak dapat dipastikan; Apache 2.0 adalah lisensi yang lazim untuk set tersebut. Pemilik proyek disarankan memastikan sumber ikon.
-3. **Ikon peluncur** (`ic_launcher_foreground.xml` dan SVG di `design/`) adalah karya Alpi Sukrian Nasution (© 2026, ASN Studio). Palet warna: foreground `#f2f3f5`, background `#1c1d21`.
-4. **Data kamus (`assets/databases/data.db.gz`).** Bersumber dari repositori [Kamus-Inggris-Indonesia](https://github.com/abdularis/Kamus-Inggris-Indonesia) (abdularis); lihat bagian 0.1. Repositori asal tidak mencantumkan penyusun atau lisensi data primernya, dan teks lisensi repositori asal belum dapat diverifikasi dari sini. Dokumen ini sengaja tidak mengarang sumber atau lisensi.
-5. **Distribusi APK.** APK belum menyertakan teks lisensi di dalamnya (tidak ada layar "Tentang" dan berkas ini tidak dibundel sebagai aset). Bila APK dibagikan ke pihak lain, sertakan berkas ini bersamanya atau tambahkan layar lisensi.
+## 3. Catatan verifikasi
 
-## 3. Teks lisensi
+1. **Dependency transitif.** Daftar di bagian 2 saya susun dari pengetahuan tentang AppCompat 1.6.1, bukan dari hasil resolusi Gradle. Untuk daftar pasti, jalankan `./gradlew :app:dependencies --configuration releaseRuntimeClasspath`. AppCompat 1.6.1 umumnya juga menarik `org.jetbrains.kotlin:kotlin-stdlib` (JetBrains s.r.o., Apache-2.0).
+2. **Ikon peluncur** (`ic_launcher_foreground.xml` dan SVG di `design/`): karya saya, © 2026 Alpi Sukrian Nasution. Palet: foreground `#f2f3f5`, background `#1c1d21`.
+3. **Distribusi APK.** APK belum menyertakan teks lisensi (tidak ada layar "Tentang" dan berkas ini tidak dibundel). Bila APK dibagikan, berkas ini harus menyertainya atau perlu ditambahkan layar lisensi.
 
-### 3.1 Apache License 2.0
+## 4. Teks lisensi
 
-Berlaku untuk AndroidX, SQLiteAssetHelper, Gradle Wrapper, dan ikon vektor (lihat catatan 2.2).
+### 4.1 Apache License 2.0
 
-Hak cipta: Copyright (C) The Android Open Source Project; Copyright (C) 2011 readyState Software Ltd; Copyright Gradle Inc.
+Berlaku untuk AndroidX, SQLiteAssetHelper, dan Gradle Wrapper. Hak cipta: The Android Open Source Project; readyState Software Ltd (2011); Gradle, Inc.
 
 ```
                                  Apache License
@@ -249,7 +231,7 @@ Hak cipta: Copyright (C) The Android Open Source Project; Copyright (C) 2011 rea
    END OF TERMS AND CONDITIONS
 ```
 
-### 3.2 SIL Open Font License 1.1
+### 4.2 SIL Open Font License 1.1
 
 Berlaku untuk font Manrope.
 
